@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FPL base theming */
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-fpl-bg text-fpl-text antialiased;
+}
+
+/************************
+ Utility components
+*************************/
+.fpl-card {
+  @apply bg-fpl-panel border border-fpl-border rounded-lg shadow-lg;
+}
+.fpl-chip {
+  @apply bg-fpl-accent text-fpl-accent-contrast font-bold rounded px-2 py-0.5;
+}
+.fpl-btn-primary {
+  @apply bg-fpl-accent text-fpl-accent-contrast font-bold px-4 py-2 rounded-lg hover:brightness-95 transition-colors;
+}
+.fpl-btn-outline {
+  @apply border-2 border-fpl-accent text-fpl-accent font-bold px-4 py-2 rounded-lg hover:bg-fpl-accent hover:text-fpl-accent-contrast transition-colors;
+}
